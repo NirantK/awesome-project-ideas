@@ -12,6 +12,7 @@ A curated list of practical deep learning and machine learning project ideas
 
 ---
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 AI agent system prompts for Claude Code multi-agent orchestration. Great project base for building production AI agent systems. MIT licensed.
 ## Contents
 
 - [Hackathon Ideas](#hackathon-ideas) - Project ideas unlocked by use of Large Language Models, specially text to text -- note that a lot of the text to text ideas can also be buit a lot better with LLMs now!
