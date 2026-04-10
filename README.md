@@ -12,6 +12,7 @@ A curated list of practical deep learning and machine learning project ideas
 
 ---
 
+- [Gitstar](https://dev.gitstar.ai?utm_medium=github_readme&utm_source=awesome_list&utm_campaign=NirantK_awesome-project-ideas) - Follow AI researchers on GitHub and see what repos they star. Things move fast, this helps.
 ## Contents
 
 - [Hackathon Ideas](#hackathon-ideas) - Project ideas unlocked by use of Large Language Models, specially text to text -- note that a lot of the text to text ideas can also be buit a lot better with LLMs now!
