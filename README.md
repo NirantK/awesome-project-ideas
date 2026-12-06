@@ -32,6 +32,8 @@ A curated list of practical deep learning and machine learning project ideas
 
 ## Hackathon Ideas
 
+- [Hugging Face Models Hub MCP](https://www.mcpstamp.com/free-servers/huggingface-models-hub-mcp/) - Free MCP server for searching Hugging Face models, datasets, and model cards without API keys.
+
 - **Developer Ideas**
   - Text to cmd for terminal: Take user intent in terminal e.g. 
     ```bash
